@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Gourav Bhardwaj 👋
 
-<!--
-**gorav-tech/gorav-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Graduate in Artificial Intelligence & Data Science  
+📍 India  
+🌱 Currently learning: Python, Machine Learning, SQL  
+🔭 Working on: My first Data Science project (Titanic Dataset)  
+💬 Ask me about: Data Science, ML basics, Python  
+📫 Connect with me: www.linkedin.com/in/goravbhardwaj
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills (Learning)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+
+---
+
+## 📊 Projects
+> 🚧 Currently building my first project — Titanic Survival Prediction  
+> *(Will be updated soon!)*
+
+---
+
+⭐ *I'm a fresher actively looking for Data Science / ML internship opportunities!*
