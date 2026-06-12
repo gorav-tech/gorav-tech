@@ -18,8 +18,7 @@
 ---
 
 ## 📊 Projects
-> 🚧 Currently building my first project — Titanic Survival Prediction  
-> *(Will be updated soon!)*
+- 🚢 [Titanic Survival Prediction](https://github.com/yourusername/titanic-survival-prediction) — ML model with 82.12% accuracy
 
 ---
 
